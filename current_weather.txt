@@ -1,0 +1,6 @@
+Current weather as of 19:08:16:
+Current: 79.3°F
+High: 90.1°F
+Low: 64.3°F
+
+Note: These values are an IP-based estimate.
